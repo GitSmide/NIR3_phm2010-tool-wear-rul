@@ -1,0 +1,22 @@
+# Данные и тяжелые артефакты
+data/raw/
+data/processed/
+*.npy
+*.npz
+*.parquet
+*.pt
+*.pth
+*.ckpt
+
+# Python и окружение
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter и IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
