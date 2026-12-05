@@ -1,0 +1,142 @@
+family,version,dataset,model,tool,n,valid
+CatBoost,—,base,CatBoost Baseline,c1,315,True
+CatBoost,—,base,CatBoost Baseline,c4,315,True
+CatBoost,—,base,CatBoost Baseline,c6,315,True
+CatBoost,—,base,CatBoost MAE,c1,315,True
+CatBoost,—,base,CatBoost MAE,c4,315,True
+CatBoost,—,base,CatBoost MAE,c6,315,True
+CatBoost,—,base,CatBoost Selected,c1,315,True
+CatBoost,—,base,CatBoost Selected,c4,315,True
+CatBoost,—,base,CatBoost Selected,c6,315,True
+CatBoost,—,base,CatBoost Tuned,c1,315,True
+CatBoost,—,base,CatBoost Tuned,c4,315,True
+CatBoost,—,base,CatBoost Tuned,c6,315,True
+CatBoost,—,extended,CatBoost Baseline,c1,315,True
+CatBoost,—,extended,CatBoost Baseline,c4,315,True
+CatBoost,—,extended,CatBoost Baseline,c6,315,True
+CatBoost,—,extended,CatBoost MAE,c1,315,True
+CatBoost,—,extended,CatBoost MAE,c4,315,True
+CatBoost,—,extended,CatBoost MAE,c6,315,True
+CatBoost,—,extended,CatBoost Selected,c1,315,True
+CatBoost,—,extended,CatBoost Selected,c4,315,True
+CatBoost,—,extended,CatBoost Selected,c6,315,True
+CatBoost,—,extended,CatBoost Tuned,c1,315,True
+CatBoost,—,extended,CatBoost Tuned,c4,315,True
+CatBoost,—,extended,CatBoost Tuned,c6,315,True
+Random Forest,—,base,RF All Features,c1,315,True
+Random Forest,—,base,RF All Features,c4,315,True
+Random Forest,—,base,RF All Features,c6,315,True
+Random Forest,—,base,RF Baseline,c1,315,True
+Random Forest,—,base,RF Baseline,c4,315,True
+Random Forest,—,base,RF Baseline,c6,315,True
+Random Forest,—,base,RF Selected,c1,315,True
+Random Forest,—,base,RF Selected,c4,315,True
+Random Forest,—,base,RF Selected,c6,315,True
+Random Forest,—,base,RF Tuned,c1,315,True
+Random Forest,—,base,RF Tuned,c4,315,True
+Random Forest,—,base,RF Tuned,c6,315,True
+Random Forest,—,extended,RF All Features,c1,315,True
+Random Forest,—,extended,RF All Features,c4,315,True
+Random Forest,—,extended,RF All Features,c6,315,True
+Random Forest,—,extended,RF Baseline,c1,315,True
+Random Forest,—,extended,RF Baseline,c4,315,True
+Random Forest,—,extended,RF Baseline,c6,315,True
+Random Forest,—,extended,RF Selected,c1,315,True
+Random Forest,—,extended,RF Selected,c4,315,True
+Random Forest,—,extended,RF Selected,c6,315,True
+Random Forest,—,extended,RF Tuned,c1,315,True
+Random Forest,—,extended,RF Tuned,c4,315,True
+Random Forest,—,extended,RF Tuned,c6,315,True
+Ridge,—,base,Ridge Baseline,c1,315,True
+Ridge,—,base,Ridge Baseline,c4,315,True
+Ridge,—,base,Ridge Baseline,c6,315,True
+Ridge,—,extended,Ridge Baseline,c1,315,True
+Ridge,—,extended,Ridge Baseline,c4,315,True
+Ridge,—,extended,Ridge Baseline,c6,315,True
+Ridge,—,extended,Ridge Clipped,c1,315,True
+Ridge,—,extended,Ridge Clipped,c4,315,True
+Ridge,—,extended,Ridge Clipped,c6,315,True
+Ridge,—,extended,Ridge Power,c1,315,True
+Ridge,—,extended,Ridge Power,c4,315,True
+Ridge,—,extended,Ridge Power,c6,315,True
+Ridge,—,extended,Ridge Regularized,c1,315,True
+Ridge,—,extended,Ridge Regularized,c4,315,True
+Ridge,—,extended,Ridge Regularized,c6,315,True
+Ridge,—,extended,Ridge Robust,c1,315,True
+Ridge,—,extended,Ridge Robust,c4,315,True
+Ridge,—,extended,Ridge Robust,c6,315,True
+Ridge,—,extended,Ridge Selected,c1,315,True
+Ridge,—,extended,Ridge Selected,c4,315,True
+Ridge,—,extended,Ridge Selected,c6,315,True
+SVR,—,base,SVR Baseline,c1,315,True
+SVR,—,base,SVR Baseline,c4,315,True
+SVR,—,base,SVR Baseline,c6,315,True
+SVR,—,base,SVR Clipped,c1,315,True
+SVR,—,base,SVR Clipped,c4,315,True
+SVR,—,base,SVR Clipped,c6,315,True
+SVR,—,base,SVR Power,c1,315,True
+SVR,—,base,SVR Power,c4,315,True
+SVR,—,base,SVR Power,c6,315,True
+SVR,—,base,SVR Power + Selected,c1,315,True
+SVR,—,base,SVR Power + Selected,c4,315,True
+SVR,—,base,SVR Power + Selected,c6,315,True
+SVR,—,base,SVR Selected,c1,315,True
+SVR,—,base,SVR Selected,c4,315,True
+SVR,—,base,SVR Selected,c6,315,True
+SVR,—,base,SVR Tuned,c1,315,True
+SVR,—,base,SVR Tuned,c4,315,True
+SVR,—,base,SVR Tuned,c6,315,True
+SVR,—,extended,SVR Baseline,c1,315,True
+SVR,—,extended,SVR Baseline,c4,315,True
+SVR,—,extended,SVR Baseline,c6,315,True
+SVR,—,extended,SVR Clipped,c1,315,True
+SVR,—,extended,SVR Clipped,c4,315,True
+SVR,—,extended,SVR Clipped,c6,315,True
+SVR,—,extended,SVR Power,c1,315,True
+SVR,—,extended,SVR Power,c4,315,True
+SVR,—,extended,SVR Power,c6,315,True
+SVR,—,extended,SVR Power + Selected,c1,315,True
+SVR,—,extended,SVR Power + Selected,c4,315,True
+SVR,—,extended,SVR Power + Selected,c6,315,True
+SVR,—,extended,SVR Selected,c1,315,True
+SVR,—,extended,SVR Selected,c4,315,True
+SVR,—,extended,SVR Selected,c6,315,True
+SVR,—,extended,SVR Tuned,c1,315,True
+SVR,—,extended,SVR Tuned,c4,315,True
+SVR,—,extended,SVR Tuned,c6,315,True
+TabPFN,v2,base,TabPFN All,c1,315,True
+TabPFN,v2,base,TabPFN All,c4,315,True
+TabPFN,v2,base,TabPFN All,c6,315,True
+TabPFN,v2,base,TabPFN Baseline,c1,315,True
+TabPFN,v2,base,TabPFN Baseline,c4,315,True
+TabPFN,v2,base,TabPFN Baseline,c6,315,True
+TabPFN,v2,base,TabPFN Clipped,c1,315,True
+TabPFN,v2,base,TabPFN Clipped,c4,315,True
+TabPFN,v2,base,TabPFN Clipped,c6,315,True
+TabPFN,v2,base,TabPFN Ensemble,c1,315,True
+TabPFN,v2,base,TabPFN Ensemble,c4,315,True
+TabPFN,v2,base,TabPFN Ensemble,c6,315,True
+TabPFN,v2,base,TabPFN Power,c1,315,True
+TabPFN,v2,base,TabPFN Power,c4,315,True
+TabPFN,v2,base,TabPFN Power,c6,315,True
+TabPFN,v2,base,TabPFN Selected,c1,315,True
+TabPFN,v2,base,TabPFN Selected,c4,315,True
+TabPFN,v2,base,TabPFN Selected,c6,315,True
+TabPFN,v2,extended,TabPFN All,c1,315,True
+TabPFN,v2,extended,TabPFN All,c4,315,True
+TabPFN,v2,extended,TabPFN All,c6,315,True
+TabPFN,v2,extended,TabPFN Baseline,c1,315,True
+TabPFN,v2,extended,TabPFN Baseline,c4,315,True
+TabPFN,v2,extended,TabPFN Baseline,c6,315,True
+TabPFN,v2,extended,TabPFN Clipped,c1,315,True
+TabPFN,v2,extended,TabPFN Clipped,c4,315,True
+TabPFN,v2,extended,TabPFN Clipped,c6,315,True
+TabPFN,v2,extended,TabPFN Ensemble,c1,315,True
+TabPFN,v2,extended,TabPFN Ensemble,c4,315,True
+TabPFN,v2,extended,TabPFN Ensemble,c6,315,True
+TabPFN,v2,extended,TabPFN Power,c1,315,True
+TabPFN,v2,extended,TabPFN Power,c4,315,True
+TabPFN,v2,extended,TabPFN Power,c6,315,True
+TabPFN,v2,extended,TabPFN Selected,c1,315,True
+TabPFN,v2,extended,TabPFN Selected,c4,315,True
+TabPFN,v2,extended,TabPFN Selected,c6,315,True

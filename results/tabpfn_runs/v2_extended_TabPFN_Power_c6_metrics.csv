@@ -1,0 +1,2 @@
+version,dataset,model,test_tool,MAE,RMSE,R2,late_MAE,late_bias,late_max_pred,late_max_true,inner_cv_MAE,best_params,seconds
+v2,extended,TabPFN Power,c6,15.2536145505956,18.368869964392463,0.8453470078016772,29.013383427095647,-29.013383427095647,203.2489390841455,234.7159485,,"{""mode"": ""power"", ""k"": 30, ""n"": null}",1.5783762999926694

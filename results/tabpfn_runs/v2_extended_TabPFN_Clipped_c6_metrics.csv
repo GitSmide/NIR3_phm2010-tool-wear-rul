@@ -1,0 +1,2 @@
+version,dataset,model,test_tool,MAE,RMSE,R2,late_MAE,late_bias,late_max_pred,late_max_true,inner_cv_MAE,best_params,seconds
+v2,extended,TabPFN Clipped,c6,10.896289902051553,12.799602319563927,0.9249092571891165,12.364538793836047,-10.35586369779431,218.50397357549815,234.7159485,,"{""mode"": ""clip"", ""k"": 30, ""n"": null}",0.7949499999958789
