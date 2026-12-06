@@ -1,0 +1,61 @@
+{
+  "version": "1.0.0",
+  "hashes": {
+    "D:\\PythonProject\\JupyterProject\\NIR3\\results\\hybrid_optimization\\inner_predictions.csv": "3f4536461bb6c979ee772e65132fb5c2db456d06de492fd8d74bc7d9f3e0fd4e",
+    "D:\\PythonProject\\JupyterProject\\NIR3\\results\\hybrid_optimization\\predictions.csv": "aa791e7211ee6fadad99db196d6c878c8ddced2d9881b3f10fa2dfc10b489838",
+    "D:\\PythonProject\\JupyterProject\\NIR3\\results\\hybrid_advanced_optimization\\manifest.json": "4db46f659476b84292325591659f7cdecf75e3a3520c67d06da606a8d8213fb3",
+    "D:\\PythonProject\\JupyterProject\\NIR3\\results\\hybrid_advanced_optimization\\predictions.csv": "a98cce35c2aa53ab7476a218ce6e42e04525c65e10693ff6c747102b34d1020e",
+    "D:\\PythonProject\\JupyterProject\\NIR3\\src\\hybrid_learned.py": "2f9b0d48f81c36cd73e35424fdca547b8715afffec6015cec62775392a8d4b75"
+  },
+  "selection": "reciprocal cross-tool proxy; not independent",
+  "folds": {
+    "c1": {
+      "selected": "Hybrid Residual Ridge",
+      "proxy_scores": {
+        "Hybrid Logistic Gate": 20.9122598242078,
+        "Hybrid Neural Gate": 21.350385068177317,
+        "Hybrid Residual Ridge": 19.82917284220155,
+        "Hybrid Residual SVR": 21.592399086871715,
+        "Hybrid Gate + Residual": 20.451973734409727
+      },
+      "hysteresis_rule": [
+        "hysteresis",
+        150,
+        10,
+        0.25
+      ]
+    },
+    "c4": {
+      "selected": "Hybrid Neural Gate",
+      "proxy_scores": {
+        "Hybrid Logistic Gate": 26.617125624742656,
+        "Hybrid Neural Gate": 24.044927658913636,
+        "Hybrid Residual Ridge": 35.80081636206837,
+        "Hybrid Residual SVR": 35.21868711676515,
+        "Hybrid Gate + Residual": 36.60998397241042
+      },
+      "hysteresis_rule": [
+        "hysteresis",
+        150,
+        10,
+        0.25
+      ]
+    },
+    "c6": {
+      "selected": "Hybrid Neural Gate",
+      "proxy_scores": {
+        "Hybrid Logistic Gate": 16.463527982826918,
+        "Hybrid Neural Gate": 16.21275728228127,
+        "Hybrid Residual Ridge": 27.655188696712134,
+        "Hybrid Residual SVR": 26.43094355569619,
+        "Hybrid Gate + Residual": 27.480789907396986
+      },
+      "hysteresis_rule": [
+        "hysteresis",
+        110,
+        10,
+        0.25
+      ]
+    }
+  }
+}

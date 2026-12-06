@@ -1,0 +1,550 @@
+{
+  "version": "1.0.0",
+  "source_hashes": {
+    "D:\\PythonProject\\JupyterProject\\NIR3\\results\\hybrid_optimization\\inner_predictions.csv": "3f4536461bb6c979ee772e65132fb5c2db456d06de492fd8d74bc7d9f3e0fd4e",
+    "D:\\PythonProject\\JupyterProject\\NIR3\\results\\hybrid_optimization\\predictions.csv": "aa791e7211ee6fadad99db196d6c878c8ddced2d9881b3f10fa2dfc10b489838",
+    "D:\\PythonProject\\JupyterProject\\NIR3\\results\\tcn_multitask_optimization\\inner_predictions.csv": "6e46ed61083854adf56357cb12b3eb3d7a3619016ae146743e1934ed13c8b28b",
+    "D:\\PythonProject\\JupyterProject\\NIR3\\results\\tcn_multitask_optimization\\predictions.csv": "05d98840c2c992837cfc143de8a6417951c1d64a29886c7d0c081f4524ba9329",
+    "D:\\PythonProject\\JupyterProject\\NIR3\\results\\hybrid_advanced_optimization\\predictions.csv": "a98cce35c2aa53ab7476a218ce6e42e04525c65e10693ff6c747102b34d1020e",
+    "D:\\PythonProject\\JupyterProject\\NIR3\\results\\hybrid_advanced_optimization\\manifest.json": "4db46f659476b84292325591659f7cdecf75e3a3520c67d06da606a8d8213fb3"
+  },
+  "rules": {
+    "c1": {
+      "Hybrid Hysteresis": {
+        "plan": [
+          [
+            "Fusion"
+          ],
+          [
+            1.0
+          ],
+          [
+            "hysteresis",
+            150,
+            10,
+            0.25
+          ]
+        ],
+        "inner_score": 16.711763725784934,
+        "inner_MAE": 9.12636652385625,
+        "inner_late_MAE": 15.170794403857368
+      },
+      "Hybrid MT Hysteresis": {
+        "plan": [
+          [
+            "MT causal"
+          ],
+          [
+            1.0
+          ],
+          [
+            "hysteresis",
+            150,
+            10,
+            0.25
+          ]
+        ],
+        "inner_score": 18.41825550425618,
+        "inner_MAE": 10.834093788148088,
+        "inner_late_MAE": 15.168323432216187
+      },
+      "Hybrid Delta Hysteresis": {
+        "plan": [
+          [
+            "Delta"
+          ],
+          [
+            1.0
+          ],
+          [
+            "hysteresis",
+            150,
+            10,
+            0.25
+          ]
+        ],
+        "inner_score": 17.882097624619483,
+        "inner_MAE": 10.293653459890901,
+        "inner_late_MAE": 15.176888329457167
+      },
+      "Hybrid Trend Hysteresis": {
+        "plan": [
+          [
+            "Trend"
+          ],
+          [
+            1.0
+          ],
+          [
+            "hysteresis",
+            150,
+            10,
+            0.25
+          ]
+        ],
+        "inner_score": 17.857820077272407,
+        "inner_MAE": 10.27618992807588,
+        "inner_late_MAE": 15.163260298393055
+      },
+      "Hybrid TCN Ensemble": {
+        "plan": [
+          [
+            "Fusion",
+            "MT ensemble"
+          ],
+          [
+            0.5,
+            0.5
+          ],
+          [
+            "hysteresis",
+            150,
+            10,
+            0.25
+          ]
+        ],
+        "inner_score": 16.90827108702537,
+        "inner_MAE": 9.322916656051623,
+        "inner_late_MAE": 15.170708861947494
+      },
+      "Hybrid Multi-Expert": {
+        "plan": [
+          [
+            "Fusion",
+            "MT ensemble"
+          ],
+          [
+            0.75,
+            0.25
+          ],
+          [
+            "sigmoid",
+            150,
+            10,
+            1
+          ]
+        ],
+        "inner_score": 16.70473800614618,
+        "inner_MAE": 9.406261051921197,
+        "inner_late_MAE": 14.596953908449965
+      },
+      "Hybrid Expert Selected": {
+        "plan": [
+          [
+            "Fusion",
+            "MT ensemble"
+          ],
+          [
+            0.75,
+            0.25
+          ],
+          [
+            "sigmoid",
+            150,
+            10,
+            1
+          ]
+        ],
+        "inner_score": 16.70473800614618,
+        "inner_MAE": 9.406261051921197,
+        "inner_late_MAE": 14.596953908449965
+      },
+      "SVR Final refit": {
+        "plan": [
+          [
+            "Fusion"
+          ],
+          [
+            1.0
+          ],
+          [
+            "fixed",
+            1.0,
+            1,
+            1
+          ]
+        ],
+        "inner_score": 24.551593029349007,
+        "inner_MAE": 16.940932441886538,
+        "inner_late_MAE": 15.221321174924938
+      },
+      "TCN Fusion refit": {
+        "plan": [
+          [
+            "Fusion"
+          ],
+          [
+            1.0
+          ],
+          [
+            "fixed",
+            0.0,
+            1,
+            1
+          ]
+        ],
+        "inner_score": 19.798209507978967,
+        "inner_MAE": 9.396909680027107,
+        "inner_late_MAE": 20.80259965590372
+      }
+    },
+    "c4": {
+      "Hybrid Hysteresis": {
+        "plan": [
+          [
+            "Fusion"
+          ],
+          [
+            1.0
+          ],
+          [
+            "hysteresis",
+            150,
+            10,
+            0.25
+          ]
+        ],
+        "inner_score": 20.44247117635123,
+        "inner_MAE": 8.822406268288994,
+        "inner_late_MAE": 23.240129816124472
+      },
+      "Hybrid MT Hysteresis": {
+        "plan": [
+          [
+            "MT causal"
+          ],
+          [
+            1.0
+          ],
+          [
+            "hysteresis",
+            150,
+            10,
+            0.25
+          ]
+        ],
+        "inner_score": 20.064716130994505,
+        "inner_MAE": 8.444657154206102,
+        "inner_late_MAE": 23.240117953576807
+      },
+      "Hybrid Delta Hysteresis": {
+        "plan": [
+          [
+            "Delta"
+          ],
+          [
+            1.0
+          ],
+          [
+            "hysteresis",
+            150,
+            10,
+            0.25
+          ]
+        ],
+        "inner_score": 20.02889126695617,
+        "inner_MAE": 8.408845493600188,
+        "inner_late_MAE": 23.240091546711962
+      },
+      "Hybrid Trend Hysteresis": {
+        "plan": [
+          [
+            "Trend"
+          ],
+          [
+            1.0
+          ],
+          [
+            "hysteresis",
+            150,
+            10,
+            0.25
+          ]
+        ],
+        "inner_score": 20.143489310376147,
+        "inner_MAE": 8.523445362555083,
+        "inner_late_MAE": 23.240087895642127
+      },
+      "Hybrid TCN Ensemble": {
+        "plan": [
+          [
+            "MT causal",
+            "Delta"
+          ],
+          [
+            0.5,
+            0.5
+          ],
+          [
+            "hysteresis",
+            150,
+            10,
+            0.25
+          ]
+        ],
+        "inner_score": 20.016768905059365,
+        "inner_MAE": 8.396716529987176,
+        "inner_late_MAE": 23.240104750144383
+      },
+      "Hybrid Multi-Expert": {
+        "plan": [
+          [
+            "Fusion",
+            "Delta"
+          ],
+          [
+            0.25,
+            0.75
+          ],
+          [
+            "sigmoid",
+            150,
+            30,
+            1
+          ]
+        ],
+        "inner_score": 19.02499051314806,
+        "inner_MAE": 8.10700095937896,
+        "inner_late_MAE": 21.835979107538204
+      },
+      "Hybrid Expert Selected": {
+        "plan": [
+          [
+            "Fusion",
+            "Delta"
+          ],
+          [
+            0.25,
+            0.75
+          ],
+          [
+            "sigmoid",
+            150,
+            30,
+            1
+          ]
+        ],
+        "inner_score": 19.02499051314806,
+        "inner_MAE": 8.10700095937896,
+        "inner_late_MAE": 21.835979107538204
+      },
+      "SVR Final refit": {
+        "plan": [
+          [
+            "Fusion"
+          ],
+          [
+            1.0
+          ],
+          [
+            "fixed",
+            1.0,
+            1,
+            1
+          ]
+        ],
+        "inner_score": 22.647850290705335,
+        "inner_MAE": 11.027469232839755,
+        "inner_late_MAE": 23.240762115731158
+      },
+      "TCN Fusion refit": {
+        "plan": [
+          [
+            "Fusion"
+          ],
+          [
+            1.0
+          ],
+          [
+            "fixed",
+            0.0,
+            1,
+            1
+          ]
+        ],
+        "inner_score": 19.964346588041078,
+        "inner_MAE": 8.42795430074963,
+        "inner_late_MAE": 23.072784574582897
+      }
+    },
+    "c6": {
+      "Hybrid Hysteresis": {
+        "plan": [
+          [
+            "Fusion"
+          ],
+          [
+            1.0
+          ],
+          [
+            "hysteresis",
+            110,
+            10,
+            0.25
+          ]
+        ],
+        "inner_score": 15.094402684015547,
+        "inner_MAE": 8.013354600452365,
+        "inner_late_MAE": 14.162096167126364
+      },
+      "Hybrid MT Hysteresis": {
+        "plan": [
+          [
+            "MT raw"
+          ],
+          [
+            1.0
+          ],
+          [
+            "hysteresis",
+            110,
+            10,
+            1.0
+          ]
+        ],
+        "inner_score": 15.345024477191362,
+        "inner_MAE": 8.263976390659993,
+        "inner_late_MAE": 14.162096173062737
+      },
+      "Hybrid Delta Hysteresis": {
+        "plan": [
+          [
+            "Delta"
+          ],
+          [
+            1.0
+          ],
+          [
+            "hysteresis",
+            110,
+            10,
+            1.0
+          ]
+        ],
+        "inner_score": 15.496026333151473,
+        "inner_MAE": 8.414978246620104,
+        "inner_late_MAE": 14.162096173062737
+      },
+      "Hybrid Trend Hysteresis": {
+        "plan": [
+          [
+            "Trend"
+          ],
+          [
+            1.0
+          ],
+          [
+            "hysteresis",
+            110,
+            10,
+            1.0
+          ]
+        ],
+        "inner_score": 15.708219285811015,
+        "inner_MAE": 8.627171199279648,
+        "inner_late_MAE": 14.162096173062737
+      },
+      "Hybrid TCN Ensemble": {
+        "plan": [
+          [
+            "Fusion",
+            "MT raw"
+          ],
+          [
+            0.5,
+            0.5
+          ],
+          [
+            "hysteresis",
+            110,
+            10,
+            1.0
+          ]
+        ],
+        "inner_score": 15.151273024740323,
+        "inner_MAE": 8.070224938208955,
+        "inner_late_MAE": 14.162096173062737
+      },
+      "Hybrid Multi-Expert": {
+        "plan": [
+          [
+            "Fusion",
+            "MT ensemble"
+          ],
+          [
+            0.75,
+            0.25
+          ],
+          [
+            "fixed",
+            0.0,
+            1,
+            1
+          ]
+        ],
+        "inner_score": 15.041068693846992,
+        "inner_MAE": 8.313672182484092,
+        "inner_late_MAE": 13.4547930227258
+      },
+      "Hybrid Expert Selected": {
+        "plan": [
+          [
+            "Fusion",
+            "MT ensemble"
+          ],
+          [
+            0.75,
+            0.25
+          ],
+          [
+            "fixed",
+            0.0,
+            1,
+            1
+          ]
+        ],
+        "inner_score": 15.041068693846992,
+        "inner_MAE": 8.313672182484092,
+        "inner_late_MAE": 13.4547930227258
+      },
+      "SVR Final refit": {
+        "plan": [
+          [
+            "Fusion"
+          ],
+          [
+            1.0
+          ],
+          [
+            "fixed",
+            1.0,
+            1,
+            1
+          ]
+        ],
+        "inner_score": 18.57500902043769,
+        "inner_MAE": 11.493960933906322,
+        "inner_late_MAE": 14.162096173062737
+      },
+      "TCN Fusion refit": {
+        "plan": [
+          [
+            "Fusion"
+          ],
+          [
+            1.0
+          ],
+          [
+            "fixed",
+            0.0,
+            1,
+            1
+          ]
+        ],
+        "inner_score": 14.899763713111989,
+        "inner_MAE": 8.214231053652732,
+        "inner_late_MAE": 13.371065318918514
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+test_tool,model,proxy_score
+c1,Hybrid Logistic Gate,20.9122598242078
+c1,Hybrid Neural Gate,21.350385068177317
+c1,Hybrid Residual Ridge,19.82917284220155
+c1,Hybrid Residual SVR,21.592399086871715
+c1,Hybrid Gate + Residual,20.451973734409727
+c4,Hybrid Logistic Gate,26.617125624742656
+c4,Hybrid Neural Gate,24.044927658913636
+c4,Hybrid Residual Ridge,35.80081636206837
+c4,Hybrid Residual SVR,35.21868711676515
+c4,Hybrid Gate + Residual,36.60998397241042
+c6,Hybrid Logistic Gate,16.463527982826918
+c6,Hybrid Neural Gate,16.21275728228127
+c6,Hybrid Residual Ridge,27.655188696712134
+c6,Hybrid Residual SVR,26.43094355569619
+c6,Hybrid Gate + Residual,27.480789907396986
