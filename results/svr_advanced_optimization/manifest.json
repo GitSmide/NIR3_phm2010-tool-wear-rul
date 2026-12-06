@@ -1,0 +1,18 @@
+{
+  "module_version": "3.0.0",
+  "python": "3.14.4",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "optuna": "5.1.0",
+    "joblib": "1.6.0",
+    "pyarrow": "26.0.1"
+  },
+  "seeds": [
+    1703,
+    1704,
+    1705
+  ],
+  "trials_per_seed": 170
+}
