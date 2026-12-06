@@ -1,0 +1,13 @@
+{
+  "recorded_configurations": 164,
+  "exact_unique_prediction_vectors": 147,
+  "folds": 492,
+  "rows": 154980,
+  "late_cut": 253,
+  "winner": {
+    "stage": "Hybrid Advanced",
+    "model": "Hybrid Hysteresis"
+  },
+  "source_code_matches_reviewed": true,
+  "evaluation": "exploratory outer LOTO; not independent model-selection validation"
+}

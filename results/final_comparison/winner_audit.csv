@@ -1,0 +1,4 @@
+tool,train_tools,rule,inner_objective,max_reproduction_error,svr_refit_difference,tcn_refit_difference,prefix_checks,svr_alpha,tcn_alpha
+c1,"c4,c6","[""hysteresis"", 150, 10, 0.25]",16.711763725784934,0.0,0.0,6.777887790576642e-06,315,0.1,0.25
+c4,"c1,c6","[""hysteresis"", 150, 10, 0.25]",20.44247117635123,0.0,0.0,6.6052817544459685e-06,315,0.1,0.25
+c6,"c1,c4","[""hysteresis"", 110, 10, 0.25]",15.094402684015547,0.0,0.0,7.549333844281136e-06,315,0.1,0.25
