@@ -1,0 +1,161 @@
+{
+  "source_hashes": {
+    "results\\hybrid_optimization\\inner_predictions.csv": "3f4536461bb6c979ee772e65132fb5c2db456d06de492fd8d74bc7d9f3e0fd4e",
+    "results\\hybrid_optimization\\predictions.csv": "aa791e7211ee6fadad99db196d6c878c8ddced2d9881b3f10fa2dfc10b489838",
+    "results\\hybrid_optimization\\manifest.json": "a2cfecdf9814ad1adf347b290a7377fd66217f771916a6d77867be58f26a34e0",
+    "results\\hybrid_advanced_optimization\\predictions.csv": "a98cce35c2aa53ab7476a218ce6e42e04525c65e10693ff6c747102b34d1020e",
+    "results\\hybrid_advanced_optimization\\manifest.json": "4db46f659476b84292325591659f7cdecf75e3a3520c67d06da606a8d8213fb3"
+  },
+  "previous_sha": "8564a6bcbe2fb2151aeb64c5a88aaeee06399f87c6e02c16ec8d18252b6d2aea",
+  "selected": {
+    "c1": {
+      "selected": "Conservative",
+      "rules": {
+        "Alignment": [
+          "Alignment",
+          15,
+          0.5,
+          0.0,
+          0.5
+        ],
+        "Conservative": [
+          "Conservative",
+          15,
+          0.5,
+          0.0,
+          0.5,
+          0.9
+        ],
+        "Multiscale": [
+          "Multiscale",
+          0.0,
+          1.0,
+          0.5,
+          "mean"
+        ],
+        "Reference + Trend": [
+          "Reference + Trend",
+          70,
+          0.0,
+          1.0,
+          0.5,
+          0.25
+        ],
+        "Velocity": [
+          "Velocity",
+          15,
+          0.0,
+          0.0,
+          0.5
+        ],
+        "Reference retuned": [
+          "Reference",
+          15,
+          0.0,
+          1.0
+        ]
+      },
+      "inner_score": 24.358017728272433
+    },
+    "c4": {
+      "selected": "Multiscale",
+      "rules": {
+        "Alignment": [
+          "Alignment",
+          15,
+          0.5,
+          0.0,
+          0.0
+        ],
+        "Conservative": [
+          "Conservative",
+          15,
+          1.0,
+          0.0,
+          0.0,
+          0.9
+        ],
+        "Multiscale": [
+          "Multiscale",
+          0.0,
+          1.0,
+          0.0,
+          "mean"
+        ],
+        "Reference + Trend": [
+          "Reference + Trend",
+          70,
+          0.0,
+          1.0,
+          0.0,
+          0.25
+        ],
+        "Velocity": [
+          "Velocity",
+          15,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Reference retuned": [
+          "Reference",
+          15,
+          0.25,
+          0.0
+        ]
+      },
+      "inner_score": 31.279827318506907
+    },
+    "c6": {
+      "selected": "Reference retuned",
+      "rules": {
+        "Alignment": [
+          "Alignment",
+          70,
+          0.5,
+          1.0,
+          2.0
+        ],
+        "Conservative": [
+          "Conservative",
+          35,
+          0.0,
+          1.0,
+          2.0,
+          0.9
+        ],
+        "Multiscale": [
+          "Multiscale",
+          0.0,
+          1.0,
+          2.0,
+          "min"
+        ],
+        "Reference + Trend": [
+          "Reference + Trend",
+          35,
+          0.0,
+          3.0,
+          2.0,
+          0.25
+        ],
+        "Velocity": [
+          "Velocity",
+          70,
+          0.0,
+          1.0,
+          2.0
+        ],
+        "Reference retuned": [
+          "Reference",
+          50,
+          0.5,
+          3.0
+        ]
+      },
+      "inner_score": 15.97844504961432
+    }
+  },
+  "objective": "MAE + .5 near MAE + .5 mean positive error + .5 near positive error",
+  "evaluation": "exploratory; same three tools; prefix checks passed"
+}

@@ -1,0 +1,512 @@
+{
+  "version": "1.0.0",
+  "source_hashes": {
+    "inner_predictions.csv": "3f4536461bb6c979ee772e65132fb5c2db456d06de492fd8d74bc7d9f3e0fd4e",
+    "predictions.csv": "aa791e7211ee6fadad99db196d6c878c8ddced2d9881b3f10fa2dfc10b489838",
+    "manifest.json": "a2cfecdf9814ad1adf347b290a7377fd66217f771916a6d77867be58f26a34e0"
+  },
+  "source_manifest": "D:\\PythonProject\\JupyterProject\\NIR3\\results\\hybrid_optimization\\manifest.json",
+  "rules": {
+    "c1": {
+      "Hybrid Fixed": {
+        "rule": [
+          "fixed",
+          0.1,
+          1,
+          1
+        ],
+        "family": "Hybrid Fixed",
+        "inner_MAE": 9.779795167398419,
+        "inner_late_MAE": 19.907764389245862
+      },
+      "Hybrid Late Cut": {
+        "rule": [
+          "cut",
+          225,
+          50,
+          1
+        ],
+        "family": "Hybrid Late Cut",
+        "inner_MAE": 8.305721766824025,
+        "inner_late_MAE": 15.221253838743541
+      },
+      "Hybrid Late Wear": {
+        "rule": [
+          "wear",
+          160,
+          40,
+          1
+        ],
+        "family": "Hybrid Late Wear",
+        "inner_MAE": 7.867910833752893,
+        "inner_late_MAE": 12.571434348564335
+      },
+      "Hybrid Adaptive": {
+        "rule": [
+          "adaptive",
+          140,
+          60,
+          10
+        ],
+        "family": "Hybrid Adaptive",
+        "inner_MAE": 8.198897090151528,
+        "inner_late_MAE": 12.753967681286356
+      },
+      "Hybrid Residual": {
+        "rule": [
+          "residual",
+          0.25,
+          0.1,
+          1
+        ],
+        "family": "Hybrid Residual",
+        "inner_MAE": 10.699010946739488,
+        "inner_late_MAE": 18.333881662147597
+      },
+      "Hybrid Sigmoid": {
+        "rule": [
+          "sigmoid",
+          150,
+          10,
+          1
+        ],
+        "family": "Hybrid Sigmoid",
+        "inner_MAE": 9.331772373035939,
+        "inner_late_MAE": 14.607504295627198
+      },
+      "Hybrid Trend": {
+        "rule": [
+          "trend",
+          160,
+          40,
+          30
+        ],
+        "family": "Hybrid Trend",
+        "inner_MAE": 8.534821852747045,
+        "inner_late_MAE": 13.707897815743333
+      },
+      "Hybrid Hysteresis": {
+        "rule": [
+          "hysteresis",
+          150,
+          10,
+          0.25
+        ],
+        "family": "Hybrid Hysteresis",
+        "inner_MAE": 9.12636652385625,
+        "inner_late_MAE": 15.170794403857368
+      },
+      "Hybrid Monotonic": {
+        "rule": [
+          "monotonic",
+          140,
+          60,
+          30
+        ],
+        "family": "Hybrid Monotonic",
+        "inner_MAE": 8.292366044660508,
+        "inner_late_MAE": 13.29997632337836
+      },
+      "Hybrid Smooth Gate": {
+        "rule": [
+          "smooth",
+          160,
+          20,
+          0.1
+        ],
+        "family": "Hybrid Smooth Gate",
+        "inner_MAE": 7.885012836017131,
+        "inner_late_MAE": 12.252868595667081
+      },
+      "Hybrid Advanced Selected": {
+        "rule": [
+          "smooth",
+          160,
+          20,
+          0.1
+        ],
+        "family": "Hybrid Smooth Gate",
+        "inner_MAE": 7.885012836017131,
+        "inner_late_MAE": 12.252868595667081
+      },
+      "Hybrid Late Priority": {
+        "rule": [
+          "smooth",
+          160,
+          20,
+          0.1
+        ],
+        "family": "Hybrid Smooth Gate",
+        "inner_MAE": 7.885012836017131,
+        "inner_late_MAE": 12.252868595667081
+      },
+      "TCN Fusion refit": {
+        "rule": [
+          "fixed",
+          0.0,
+          1,
+          1
+        ],
+        "family": "baseline",
+        "inner_MAE": null,
+        "inner_late_MAE": null
+      },
+      "SVR Final refit": {
+        "rule": [
+          "fixed",
+          1.0,
+          1,
+          1
+        ],
+        "family": "baseline",
+        "inner_MAE": null,
+        "inner_late_MAE": null
+      },
+      "Hybrid Nested Selected (prior)": {
+        "rule": [
+          "wear",
+          160,
+          40,
+          1
+        ],
+        "family": "prior",
+        "inner_MAE": null,
+        "inner_late_MAE": null
+      }
+    },
+    "c4": {
+      "Hybrid Fixed": {
+        "rule": [
+          "fixed",
+          0.2,
+          1,
+          1
+        ],
+        "family": "Hybrid Fixed",
+        "inner_MAE": 8.332096904786752,
+        "inner_late_MAE": 22.56785696321275
+      },
+      "Hybrid Late Cut": {
+        "rule": [
+          "cut",
+          250,
+          100,
+          1
+        ],
+        "family": "Hybrid Late Cut",
+        "inner_MAE": 8.380111760746543,
+        "inner_late_MAE": 22.83255202406122
+      },
+      "Hybrid Late Wear": {
+        "rule": [
+          "wear",
+          160,
+          40,
+          1
+        ],
+        "family": "Hybrid Late Wear",
+        "inner_MAE": 7.392486650761927,
+        "inner_late_MAE": 19.053798078483698
+      },
+      "Hybrid Adaptive": {
+        "rule": [
+          "adaptive",
+          140,
+          60,
+          10
+        ],
+        "family": "Hybrid Adaptive",
+        "inner_MAE": 7.694910150066946,
+        "inner_late_MAE": 20.449452757566185
+      },
+      "Hybrid Residual": {
+        "rule": [
+          "residual",
+          0.25,
+          0.5,
+          1
+        ],
+        "family": "Hybrid Residual",
+        "inner_MAE": 8.396753306144978,
+        "inner_late_MAE": 22.583303742047576
+      },
+      "Hybrid Sigmoid": {
+        "rule": [
+          "sigmoid",
+          150,
+          30,
+          1
+        ],
+        "family": "Hybrid Sigmoid",
+        "inner_MAE": 8.556058552624915,
+        "inner_late_MAE": 21.97518164581534
+      },
+      "Hybrid Trend": {
+        "rule": [
+          "trend",
+          160,
+          60,
+          30
+        ],
+        "family": "Hybrid Trend",
+        "inner_MAE": 7.539653732450768,
+        "inner_late_MAE": 19.953043226575723
+      },
+      "Hybrid Hysteresis": {
+        "rule": [
+          "hysteresis",
+          150,
+          10,
+          0.25
+        ],
+        "family": "Hybrid Hysteresis",
+        "inner_MAE": 8.822406268288994,
+        "inner_late_MAE": 23.240129816124472
+      },
+      "Hybrid Monotonic": {
+        "rule": [
+          "monotonic",
+          140,
+          60,
+          10
+        ],
+        "family": "Hybrid Monotonic",
+        "inner_MAE": 7.696902279697632,
+        "inner_late_MAE": 20.46213236360591
+      },
+      "Hybrid Smooth Gate": {
+        "rule": [
+          "smooth",
+          160,
+          40,
+          0.1
+        ],
+        "family": "Hybrid Smooth Gate",
+        "inner_MAE": 7.340098444891696,
+        "inner_late_MAE": 18.388676007211316
+      },
+      "Hybrid Advanced Selected": {
+        "rule": [
+          "smooth",
+          160,
+          40,
+          0.1
+        ],
+        "family": "Hybrid Smooth Gate",
+        "inner_MAE": 7.340098444891696,
+        "inner_late_MAE": 18.388676007211316
+      },
+      "Hybrid Late Priority": {
+        "rule": [
+          "smooth",
+          160,
+          40,
+          0.1
+        ],
+        "family": "Hybrid Smooth Gate",
+        "inner_MAE": 7.340098444891696,
+        "inner_late_MAE": 18.388676007211316
+      },
+      "TCN Fusion refit": {
+        "rule": [
+          "fixed",
+          0.0,
+          1,
+          1
+        ],
+        "family": "baseline",
+        "inner_MAE": null,
+        "inner_late_MAE": null
+      },
+      "SVR Final refit": {
+        "rule": [
+          "fixed",
+          1.0,
+          1,
+          1
+        ],
+        "family": "baseline",
+        "inner_MAE": null,
+        "inner_late_MAE": null
+      },
+      "Hybrid Nested Selected (prior)": {
+        "rule": [
+          "wear",
+          160,
+          40,
+          1
+        ],
+        "family": "prior",
+        "inner_MAE": null,
+        "inner_late_MAE": null
+      }
+    },
+    "c6": {
+      "Hybrid Fixed": {
+        "rule": [
+          "fixed",
+          0.0,
+          1,
+          1
+        ],
+        "family": "Hybrid Fixed",
+        "inner_MAE": 8.214231053652732,
+        "inner_late_MAE": 13.371065318918514
+      },
+      "Hybrid Late Cut": {
+        "rule": [
+          "cut",
+          250,
+          100,
+          1
+        ],
+        "family": "Hybrid Late Cut",
+        "inner_MAE": 8.275159553810063,
+        "inner_late_MAE": 13.676344306697365
+      },
+      "Hybrid Late Wear": {
+        "rule": [
+          "wear",
+          160,
+          60,
+          1
+        ],
+        "family": "Hybrid Late Wear",
+        "inner_MAE": 8.284850843210481,
+        "inner_late_MAE": 13.724164266707271
+      },
+      "Hybrid Adaptive": {
+        "rule": [
+          "adaptive",
+          100,
+          20,
+          10
+        ],
+        "family": "Hybrid Adaptive",
+        "inner_MAE": 8.182320605523532,
+        "inner_late_MAE": 13.344805670088494
+      },
+      "Hybrid Residual": {
+        "rule": [
+          "residual",
+          0.25,
+          0.1,
+          1
+        ],
+        "family": "Hybrid Residual",
+        "inner_MAE": 8.62774432834488,
+        "inner_late_MAE": 13.242315791559424
+      },
+      "Hybrid Sigmoid": {
+        "rule": [
+          "sigmoid",
+          150,
+          20,
+          1
+        ],
+        "family": "Hybrid Sigmoid",
+        "inner_MAE": 8.304448221844208,
+        "inner_late_MAE": 13.794252050961552
+      },
+      "Hybrid Trend": {
+        "rule": [
+          "trend",
+          160,
+          20,
+          15
+        ],
+        "family": "Hybrid Trend",
+        "inner_MAE": 8.258236163827725,
+        "inner_late_MAE": 13.588015843749783
+      },
+      "Hybrid Hysteresis": {
+        "rule": [
+          "hysteresis",
+          110,
+          10,
+          0.25
+        ],
+        "family": "Hybrid Hysteresis",
+        "inner_MAE": 8.013354600452365,
+        "inner_late_MAE": 14.162096167126364
+      },
+      "Hybrid Monotonic": {
+        "rule": [
+          "monotonic",
+          100,
+          20,
+          60
+        ],
+        "family": "Hybrid Monotonic",
+        "inner_MAE": 8.128206228410159,
+        "inner_late_MAE": 13.718014761059097
+      },
+      "Hybrid Smooth Gate": {
+        "rule": [
+          "smooth",
+          160,
+          60,
+          0.1
+        ],
+        "family": "Hybrid Smooth Gate",
+        "inner_MAE": 8.259487450088878,
+        "inner_late_MAE": 13.59734730109924
+      },
+      "Hybrid Advanced Selected": {
+        "rule": [
+          "adaptive",
+          100,
+          20,
+          10
+        ],
+        "family": "Hybrid Adaptive",
+        "inner_MAE": 8.182320605523532,
+        "inner_late_MAE": 13.344805670088494
+      },
+      "Hybrid Late Priority": {
+        "rule": [
+          "adaptive",
+          100,
+          20,
+          10
+        ],
+        "family": "Hybrid Adaptive",
+        "inner_MAE": 8.182320605523532,
+        "inner_late_MAE": 13.344805670088494
+      },
+      "TCN Fusion refit": {
+        "rule": [
+          "fixed",
+          0.0,
+          1,
+          1
+        ],
+        "family": "baseline",
+        "inner_MAE": null,
+        "inner_late_MAE": null
+      },
+      "SVR Final refit": {
+        "rule": [
+          "fixed",
+          1.0,
+          1,
+          1
+        ],
+        "family": "baseline",
+        "inner_MAE": null,
+        "inner_late_MAE": null
+      },
+      "Hybrid Nested Selected (prior)": {
+        "rule": [
+          "adaptive",
+          100,
+          20,
+          10
+        ],
+        "family": "prior",
+        "inner_MAE": null,
+        "inner_late_MAE": null
+      }
+    }
+  }
+}

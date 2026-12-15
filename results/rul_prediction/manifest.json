@@ -1,0 +1,316 @@
+{
+  "version": "1.0.0",
+  "threshold": 150.0,
+  "horizon": 315,
+  "near": 50,
+  "candidate_count": 131,
+  "objective": "mean inner MAE + 0.5 * near MAE",
+  "source_hashes": {
+    "results\\hybrid_optimization\\inner_predictions.csv": "3f4536461bb6c979ee772e65132fb5c2db456d06de492fd8d74bc7d9f3e0fd4e",
+    "results\\hybrid_optimization\\predictions.csv": "aa791e7211ee6fadad99db196d6c878c8ddced2d9881b3f10fa2dfc10b489838",
+    "results\\hybrid_optimization\\manifest.json": "a2cfecdf9814ad1adf347b290a7377fd66217f771916a6d77867be58f26a34e0",
+    "results\\hybrid_advanced_optimization\\predictions.csv": "a98cce35c2aa53ab7476a218ce6e42e04525c65e10693ff6c747102b34d1020e",
+    "results\\hybrid_advanced_optimization\\manifest.json": "4db46f659476b84292325591659f7cdecf75e3a3520c67d06da606a8d8213fb3"
+  },
+  "selected": {
+    "c1": {
+      "train_tools": [
+        "c4",
+        "c6"
+      ],
+      "family_rules": {
+        "Age Baseline": [
+          "Age Baseline",
+          0,
+          0.0,
+          0.0
+        ],
+        "Linear": [
+          "Linear",
+          120,
+          0.5,
+          0.0
+        ],
+        "Robust": [
+          "Robust",
+          120,
+          0.5,
+          0.0
+        ],
+        "Exponential": [
+          "Exponential",
+          120,
+          0.5,
+          0.0
+        ],
+        "Polynomial": [
+          "Polynomial",
+          80,
+          0.5,
+          1.0
+        ],
+        "Adaptive": [
+          "Adaptive",
+          50,
+          0.5,
+          0.25
+        ],
+        "Reference": [
+          "Reference",
+          15,
+          0.0,
+          1.0
+        ]
+      },
+      "ensemble_members": [
+        [
+          "Linear",
+          120,
+          0.5,
+          0.0
+        ],
+        [
+          "Robust",
+          120,
+          0.5,
+          0.0
+        ],
+        [
+          "Exponential",
+          120,
+          0.5,
+          0.0
+        ],
+        [
+          "Polynomial",
+          80,
+          0.5,
+          1.0
+        ],
+        [
+          "Adaptive",
+          50,
+          0.5,
+          0.25
+        ],
+        [
+          "Reference",
+          15,
+          0.0,
+          1.0
+        ]
+      ],
+      "inner_scores": {
+        "Age Baseline": 60.48098186643078,
+        "Linear": 37.80595140193004,
+        "Robust": 38.05340414284239,
+        "Exponential": 35.59564311775951,
+        "Polynomial": 37.726325336245125,
+        "Adaptive": 38.10406412612146,
+        "Reference": 25.960731877918423,
+        "Ensemble": 33.38599614639531
+      },
+      "selected_family": "Reference"
+    },
+    "c4": {
+      "train_tools": [
+        "c1",
+        "c6"
+      ],
+      "family_rules": {
+        "Age Baseline": [
+          "Age Baseline",
+          0,
+          0.0,
+          0.0
+        ],
+        "Linear": [
+          "Linear",
+          120,
+          0.5,
+          0.0
+        ],
+        "Robust": [
+          "Robust",
+          120,
+          0.5,
+          0.0
+        ],
+        "Exponential": [
+          "Exponential",
+          120,
+          0.5,
+          0.0
+        ],
+        "Polynomial": [
+          "Polynomial",
+          80,
+          0.5,
+          1.0
+        ],
+        "Adaptive": [
+          "Adaptive",
+          50,
+          0.5,
+          0.25
+        ],
+        "Reference": [
+          "Reference",
+          15,
+          0.25,
+          0.0
+        ]
+      },
+      "ensemble_members": [
+        [
+          "Linear",
+          120,
+          0.5,
+          0.0
+        ],
+        [
+          "Robust",
+          120,
+          0.5,
+          0.0
+        ],
+        [
+          "Exponential",
+          120,
+          0.5,
+          0.0
+        ],
+        [
+          "Polynomial",
+          80,
+          0.5,
+          1.0
+        ],
+        [
+          "Adaptive",
+          50,
+          0.5,
+          0.25
+        ],
+        [
+          "Reference",
+          15,
+          0.25,
+          0.0
+        ]
+      ],
+      "inner_scores": {
+        "Age Baseline": 66.39760147601476,
+        "Linear": 50.854328551945535,
+        "Robust": 53.382558920496976,
+        "Exponential": 49.344580991679834,
+        "Polynomial": 49.75588111782397,
+        "Adaptive": 53.39382195527509,
+        "Reference": 27.352267568302018,
+        "Ensemble": 48.537316267677255
+      },
+      "selected_family": "Reference"
+    },
+    "c6": {
+      "train_tools": [
+        "c1",
+        "c4"
+      ],
+      "family_rules": {
+        "Age Baseline": [
+          "Age Baseline",
+          0,
+          0.0,
+          0.0
+        ],
+        "Linear": [
+          "Linear",
+          30,
+          0.5,
+          0.0
+        ],
+        "Robust": [
+          "Robust",
+          30,
+          0.5,
+          0.0
+        ],
+        "Exponential": [
+          "Exponential",
+          30,
+          0.5,
+          0.0
+        ],
+        "Polynomial": [
+          "Polynomial",
+          80,
+          0.5,
+          1.0
+        ],
+        "Adaptive": [
+          "Adaptive",
+          30,
+          0.5,
+          0.75
+        ],
+        "Reference": [
+          "Reference",
+          50,
+          0.5,
+          3.0
+        ]
+      },
+      "ensemble_members": [
+        [
+          "Linear",
+          30,
+          0.5,
+          0.0
+        ],
+        [
+          "Robust",
+          30,
+          0.5,
+          0.0
+        ],
+        [
+          "Exponential",
+          30,
+          0.5,
+          0.0
+        ],
+        [
+          "Polynomial",
+          80,
+          0.5,
+          1.0
+        ],
+        [
+          "Adaptive",
+          30,
+          0.5,
+          0.75
+        ],
+        [
+          "Reference",
+          50,
+          0.5,
+          3.0
+        ]
+      ],
+      "inner_scores": {
+        "Age Baseline": 7.398795311482527,
+        "Linear": 59.29032238265557,
+        "Robust": 57.48631052809131,
+        "Exponential": 52.3595438037801,
+        "Polynomial": 47.61807301506332,
+        "Adaptive": 56.629885905709166,
+        "Reference": 11.903962444186831,
+        "Ensemble": 52.78009995656541
+      },
+      "selected_family": "Age Baseline"
+    }
+  },
+  "evaluation": "exploratory outer LOTO; upstream hybrid inner predictions reused for RUL selection",
+  "evaluation_window": "cuts 1 through first observed threshold crossing inclusive; tool-macro average"
+}
