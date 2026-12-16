@@ -1,22 +1,89 @@
-# Данные и тяжелые артефакты
-data/raw/
-data/processed/
+# Исходные данные PHM 2010 и результаты предобработки
+/data/raw/
+/data/processed/
+
+# Тяжёлые данные, веса моделей и сериализованные объекты
 *.npy
 *.npz
 *.parquet
 *.pt
 *.pth
 *.ckpt
+*.safetensors
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.onnx
 
-# Python и окружение
-__pycache__/
-*.py[cod]
+# Локальные базы Optuna и промежуточные расчёты
+/results/**/*.db
+/results/**/*.db-*
+/results/**/*.sqlite
+/results/**/*.sqlite-*
+/results/**/*.sqlite3
+/results/**/*.sqlite3-*
+/results/**/checkpoints/
+/results/**/tensorboard/
+/results/**/logs/
+/results/**/cache/
+
+# Временные сборки и архивы (готовая папка portable остаётся в Git)
+/ToolWearMonitor_release/
+/ToolWear build */
+/ToolWearMonitor/*.zip
+/*.zip
+/*.7z
+/*.rar
+/build/
+/dist/
+*.exe
+*.partial
+*.tmp
+
+# Виртуальные окружения Python и локальные зависимости
 .venv/
 venv/
 env/
+runtime/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 
 # Jupyter и IDE
 .ipynb_checkpoints/
-.vscode/
 .idea/
+.vscode/
+.spyderproject/
+.spyproject/
+
+# Локальная конфигурация и секреты
+.env
+.env.*
+!.env.example
+**/.streamlit/secrets.toml
+*.log
+
+# Служебные файлы ОС
 .DS_Store
+Thumbs.db
+Desktop.ini
+
+# Готовая переносимая версия — модели и исполняемый файл нужны пользователю
+!/ToolWearMonitor_portable/models/*.joblib
+!/ToolWearMonitor_portable/models/*.npz
+!/ToolWearMonitor_portable/models/*.pt
+!/ToolWearMonitor_portable/ToolWearMonitor.exe
+
+# Файлы, создаваемые после setup.bat (только локально)
+/ToolWearMonitor_portable/.venv/
+/ToolWearMonitor_portable/runtime/
+/ToolWearMonitor_portable/ENVIRONMENT_OK
